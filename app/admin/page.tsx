@@ -39,7 +39,8 @@ export default async function AdminPage() {
       <p className="-mt-3 mb-5 text-[13px] leading-relaxed text-text-dim">
         Resultados nunca são inventados: sem placar lançado aqui, o jogo fica
         como <em>aguardando resultado</em>.
-        {DEMO_MODE && " Em modo demo, qualquer visitante é admin."}
+        {DEMO_MODE &&
+          " Em modo demo qualquer visitante é admin e os resultados lançados não persistem em deploy serverless — configure o Supabase (grátis) para valer de verdade."}
       </p>
       <div className="space-y-6">
         {[...byStage.entries()].map(([stage, list]) => (

@@ -126,17 +126,6 @@ export function ensureUser(id: string, name = "Convidado"): Profile {
   return p;
 }
 
-export function poolsOf(userId: string): Pool[] {
-  const out: Pool[] = [];
-  for (const [poolId, members] of db.poolMembers) {
-    if (members.has(userId)) {
-      const pool = db.pools.get(poolId);
-      if (pool) out.push({ ...pool, membersCount: members.size });
-    }
-  }
-  return out.sort((a, b) => a.createdAt.localeCompare(b.createdAt));
-}
-
 export function recomputeMatchPoints(matchId: number) {
   const m = db.matches.get(matchId);
   if (!m) return;
