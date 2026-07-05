@@ -172,6 +172,7 @@ export const supabaseProvider: DataProvider = {
   },
 
   async getPool(idOrCode, _userId) {
+    void _userId; // RLS já restringe a membros
     const supabase = await createSupabaseServer();
     const { data } = await supabase
       .from("pools")

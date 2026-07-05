@@ -34,7 +34,7 @@ export function AppShell({
         {headerExtra}
       </header>
 
-      <main className="mx-auto w-full max-w-md flex-1 px-4 pb-[84px] pt-4 md:max-w-3xl md:pb-10">
+      <main className="mx-auto w-full max-w-md flex-1 px-4 pb-[84px] pt-4 md:max-w-xl md:pb-10">
         {title ? (
           <h1 className="mb-4 text-xl font-bold tracking-tight">{title}</h1>
         ) : null}

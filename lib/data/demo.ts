@@ -1,12 +1,5 @@
 import "server-only";
-import type {
-  Match,
-  MatchStatus,
-  Pool,
-  Prediction,
-  Profile,
-  RankingEntry,
-} from "@/lib/types";
+import type { Match, Pool, Prediction, RankingEntry } from "@/lib/types";
 import { DataError, type DataProvider } from "./provider";
 import {
   db,
