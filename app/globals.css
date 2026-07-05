@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "flag-icons/css/flag-icons.min.css";
+
+/*
+ * Copa Bolão — design tokens
+ * Dark-first palette. Nunca usar cinzas genéricos do Tailwind:
+ * toda cor da UI vem destes tokens.
+ */
+@theme {
+  /* superfícies (azul-carvão profundo, referência FotMob/Sofascore dark) */
+  --color-bg: #07090e;
+  --color-surface: #10141c;
+  --color-surface-2: #171d28;
+  --color-surface-3: #1f2735;
+  --color-line: #232c3b;
+  --color-line-strong: #2e3949;
+
+  /* texto */
+  --color-text: #f0f4fa;
+  --color-text-dim: #8e9bad;
+  --color-text-faint: #5b6779;
+
+  /* marca (verde-campo elétrico) */
+  --color-brand: #2bd97c;
+  --color-brand-strong: #16b862;
+  --color-brand-deep: #0a3d24;
+  --color-on-brand: #04170d;
+
+  /* estados de jogo e pontuação */
+  --color-live: #ff4d5e;
+  --color-gold: #ffc53d;
+  --color-info: #4da3ff;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --radius-card: 1rem;
+
+  --shadow-card: 0 1px 0 0 rgb(255 255 255 / 0.03) inset,
+    0 8px 24px -12px rgb(0 0 0 / 0.6);
+
+  --animate-pulse-live: pulse-live 1.6s ease-in-out infinite;
+  --animate-pop: pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  --animate-shimmer: shimmer 1.8s linear infinite;
+  --animate-rise: rise 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes pulse-live {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.35;
+    }
+  }
+  @keyframes pop {
+    0% {
+      transform: scale(0.6);
+      opacity: 0;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+  @keyframes rise {
+    0% {
+      transform: translateY(8px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* números de placar/pontos sempre tabulares */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* skeleton shimmer */
+.skeleton {
+  background: linear-gradient(
+    100deg,
+    var(--color-surface-2) 40%,
+    var(--color-surface-3) 50%,
+    var(--color-surface-2) 60%
+  );
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+/* bandeira circular */
+.flag-round {
+  border-radius: 9999px;
+  box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.09);
+  background-size: cover;
+  background-position: center;
+}
+
+/* esconde spinners nativos de <input type=number> */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+::selection {
+  background: var(--color-brand-deep);
+  color: var(--color-text);
+}
