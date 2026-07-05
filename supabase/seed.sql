@@ -100,13 +100,13 @@ values
 (95, 'R16', null, '2026-07-07T16:00:00Z', 'Mercedes-Benz Stadium', 'Atlanta', 'Argentina', 'Egypt', 'ar', 'eg', 'scheduled', null, null, null),
 (96, 'R16', null, '2026-07-07T20:00:00Z', 'BC Place', 'Vancouver', 'Switzerland', 'Colombia', 'ch', 'co', 'scheduled', null, null, null),
 (97, 'QF', null, '2026-07-09T20:30:00Z', 'Gillette Stadium', 'Boston', 'France', 'Morocco', 'fr', 'ma', 'scheduled', null, null, null),
-(98, 'QF', null, '2026-07-10T19:00:00Z', 'SoFi Stadium', 'Los Angeles', 'Vencedor do jogo 93', 'Vencedor do jogo 94', null, null, 'scheduled', null, null, null),
-(99, 'QF', null, '2026-07-11T21:00:00Z', 'Hard Rock Stadium', 'Miami Gardens', 'Vencedor do jogo 91', 'Vencedor do jogo 92', null, null, 'scheduled', null, null, null),
-(100, 'QF', null, '2026-07-12T01:00:00Z', 'Arrowhead Stadium', 'Kansas City', 'Vencedor do jogo 95', 'Vencedor do jogo 96', null, null, 'scheduled', null, null, null),
-(101, 'SF', null, '2026-07-14T19:00:00Z', 'AT&T Stadium', 'Arlington', 'Vencedor do jogo 97', 'Vencedor do jogo 98', null, null, 'scheduled', null, null, null),
-(102, 'SF', null, '2026-07-15T19:00:00Z', 'Mercedes-Benz Stadium', 'Atlanta', 'Vencedor do jogo 99', 'Vencedor do jogo 100', null, null, 'scheduled', null, null, null),
-(103, '3RD', null, '2026-07-18T21:00:00Z', 'Hard Rock Stadium', 'Miami Gardens', 'Perdedor do jogo 101', 'Perdedor do jogo 102', null, null, 'scheduled', null, null, null),
-(104, 'F', null, '2026-07-19T19:00:00Z', 'MetLife Stadium', 'East Rutherford', 'Vencedor do jogo 101', 'Vencedor do jogo 102', null, null, 'scheduled', null, null, null)
+(98, 'QF', null, '2026-07-10T19:00:00Z', 'SoFi Stadium', 'Los Angeles', 'Vencedor jogo 93', 'Vencedor jogo 94', null, null, 'scheduled', null, null, null),
+(99, 'QF', null, '2026-07-11T21:00:00Z', 'Hard Rock Stadium', 'Miami Gardens', 'Vencedor jogo 91', 'Vencedor jogo 92', null, null, 'scheduled', null, null, null),
+(100, 'QF', null, '2026-07-12T01:00:00Z', 'Arrowhead Stadium', 'Kansas City', 'Vencedor jogo 95', 'Vencedor jogo 96', null, null, 'scheduled', null, null, null),
+(101, 'SF', null, '2026-07-14T19:00:00Z', 'AT&T Stadium', 'Arlington', 'Vencedor jogo 97', 'Vencedor jogo 98', null, null, 'scheduled', null, null, null),
+(102, 'SF', null, '2026-07-15T19:00:00Z', 'Mercedes-Benz Stadium', 'Atlanta', 'Vencedor jogo 99', 'Vencedor jogo 100', null, null, 'scheduled', null, null, null),
+(103, '3RD', null, '2026-07-18T21:00:00Z', 'Hard Rock Stadium', 'Miami Gardens', 'Perdedor jogo 101', 'Perdedor jogo 102', null, null, 'scheduled', null, null, null),
+(104, 'F', null, '2026-07-19T19:00:00Z', 'MetLife Stadium', 'East Rutherford', 'Vencedor jogo 101', 'Vencedor jogo 102', null, null, 'scheduled', null, null, null)
 on conflict (id) do update set
   stage = excluded.stage,
   group_name = excluded.group_name,

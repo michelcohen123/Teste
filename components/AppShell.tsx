@@ -18,7 +18,7 @@ export function AppShell({
 }) {
   return (
     <div className="flex min-h-dvh flex-col">
-      <header className="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-line bg-bg/95 backdrop-blur-xl">
         <div className="mx-auto flex h-14 w-full max-w-md items-center justify-between gap-3 px-4 md:max-w-3xl">
           <Link href="/" className="flex items-center gap-2.5">
             <LogoMark className="size-7" />

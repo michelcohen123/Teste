@@ -74,9 +74,9 @@ function clean(s) {
 
 function translatePlaceholder(name) {
   const w = name.match(/^Winner Match (\d+)$/i);
-  if (w) return `Vencedor do jogo ${w[1]}`;
+  if (w) return `Vencedor jogo ${w[1]}`;
   const l = name.match(/^Loser Match (\d+)$/i);
-  if (l) return `Perdedor do jogo ${l[1]}`;
+  if (l) return `Perdedor jogo ${l[1]}`;
   return name;
 }
 
